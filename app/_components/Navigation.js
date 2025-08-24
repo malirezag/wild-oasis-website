@@ -1,6 +1,10 @@
 import Link from "next/link";
+import { auth } from "../auth";
+import Image from "next/image";
 
-export default function Navigation() {
+export default async function Navigation() {
+  const session = await auth();
+
   return (
     <nav className="z-10 text-xl">
       <ul className="flex gap-16 items-center">
@@ -12,6 +16,7 @@ export default function Navigation() {
             Cabins
           </Link>
         </li>
+
         <li>
           <Link
             href="/about"
@@ -21,12 +26,29 @@ export default function Navigation() {
           </Link>
         </li>
         <li>
-          <Link
-            href="/account"
-            className="hover:text-accent-400 transition-colors"
-          >
-            Guest area
-          </Link>
+          {session?.user?.image ? (
+            <Link
+              href="/account"
+              className="hover:text-accent-400 transition-colors flex flex-row items-center gap-4"
+            >
+              <Image
+                className="rounded-full "
+                width={30}
+                height={30}
+                src={session?.user?.image}
+                alt={session.user.name}
+                referrerPolicy="no-referrer"
+              />
+              <span>Guest area</span>
+            </Link>
+          ) : (
+            <Link
+              href="/account"
+              className="hover:text-accent-400 transition-colors"
+            >
+              Guest area
+            </Link>
+          )}
         </li>
       </ul>
     </nav>
