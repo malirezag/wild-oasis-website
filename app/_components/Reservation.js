@@ -1,5 +1,5 @@
 import { getBookedDatesByCabinId, getSettings } from "../_lib/data-service";
-import { auth } from "../auth";
+import { auth } from "../_lib/auth";
 import DateSelector from "./DateSelector";
 import LoginMessage from "./LoginMessage";
 import ReservationForm from "./ReservationForm";
