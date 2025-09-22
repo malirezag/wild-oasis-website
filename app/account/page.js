@@ -3,6 +3,7 @@ import { auth } from "../_lib/auth";
 export const metadata = {
   title: "Account",
 };
+export const dynamic = "force-dynamic";
 
 async function page() {
   const session = await auth();
