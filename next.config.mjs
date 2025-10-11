@@ -4,19 +4,14 @@ const nextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "syzksfhafjzqwcqhpelq.supabase.co",
-        pathname: "/storage/v1/object/public/**",
-      },
-      {
-        protocol: "https",
-        hostname: "syzksfhafjzqwcqhpelq.supabase.co",
+        hostname: "npymylnrnxunoicfqfbf.supabase.co",
         port: "",
         pathname: "/storage/v1/object/public/cabin-images/**",
         search: "",
       },
       {
         protocol: "https",
-        hostname: "dclaevazetcjjkrzczpc.supabase.co",
+        hostname: "syzksfhafjzqwcqhpelq.supabase.co",
         port: "",
         pathname: "/storage/v1/object/public/cabin-images/**",
         search: "",
