@@ -9,6 +9,7 @@ function CabinCard({ cabin }) {
     <div className="flex border-primary-800 border">
       <div className=" flex-1 relative">
         <Image
+          sizes=""
           fill
           src={image}
           alt={`Cabin ${name}`}
